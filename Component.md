@@ -39,6 +39,8 @@ test-dialog-1:
 ```
 ![2023-08-25_18 43 34](https://github.com/toxicity188/QuestAdder/assets/114675706/dc0d1da3-d303-44a7-956e-d935f472d8bf)  
 you can use space font by using **<<space:pixel>>** pattern.
+## Font
+you can use your custom font by using **<font:font key>** pattern.
 ## Icon
 ![13](https://github.com/toxicity188/QuestAdder/assets/114675706/8ff12e6e-69af-454b-b56f-35dd93d3045f)  
 First, to use icon, you have to bring your icon.  
