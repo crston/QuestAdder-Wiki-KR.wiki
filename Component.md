@@ -15,11 +15,6 @@ test-dialog-1:
 ```
 ![2](https://github.com/toxicity188/QuestAdder/assets/114675706/7f2d2cb3-d831-42ab-82ee-adb448f69818)  
 you also can use hex color by using **<color:#hex(six char)>** pattern.
-```
-test-dialog-1:
-  talk:
-    - <gradient:#FFD800-#FF0000>Hello world!
-```
 ## Decoration
 ```
 test-dialog-1:
