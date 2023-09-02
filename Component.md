@@ -1,4 +1,3 @@
-# Component
 This docs will teach you how to write the text of dialog, quest, and etc.
 ## Color
 ```
