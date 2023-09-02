@@ -22,4 +22,4 @@ And this is a content of **config.yml**. let me explain that.
 this is the content of **database.yml**. It refers to way to save user data.  
 you can choose yml or mysql.  
 ![7](https://github.com/toxicity188/QuestAdder/assets/114675706/3bb6473a-c9b8-4500-a3f6-49175ac316d7)  
-if you execute "/qa re[rl,reload]", your change will be accepted.
+if you execute "/qa re[rl,reload]", your change will be approved.
