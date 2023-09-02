@@ -1,4 +1,6 @@
-Welcome to the QuestAdder wiki!
+Welcome to the QuestAdder wiki!  
+
+Please feel free to join [my discord server](https://discord.com/invite/rePyFESDbk) if you have a question.
 
 - [Setting](https://github.com/toxicity188/QuestAdder/wiki/Setting)
 - [General](https://github.com/toxicity188/QuestAdder/wiki/General)
