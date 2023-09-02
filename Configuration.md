@@ -19,7 +19,7 @@ And this is a content of **config.yml**. let me explain that.
 - time-format: a format of time.
 - quest-suffix: a last lore of quest's icon.  
 ![5](https://github.com/toxicity188/QuestAdder/assets/114675706/cb37fd49-9506-4c7c-9635-2ab1e0e08d15)  
-this is the content of **database.yml**. It refer to save location of user data.  
+this is the content of **database.yml**. It refers to way to save user data.  
 you can choose yml or mysql.  
 ![7](https://github.com/toxicity188/QuestAdder/assets/114675706/3bb6473a-c9b8-4500-a3f6-49175ac316d7)  
 if you execute "/qa re[rl,reload]", your change will be accepted.
