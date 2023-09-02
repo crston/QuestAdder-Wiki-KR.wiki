@@ -6,3 +6,4 @@
 # [Mechanic](https://github.com/toxicity188/QuestAdder/wiki/Mechanic)
 - [Dialog](https://github.com/toxicity188/QuestAdder/wiki/Dialog)
 # [Support](https://github.com/toxicity188/QuestAdder/wiki/Support)
+- [PlaceholderAPI](https://github.com/toxicity188/QuestAdder/wiki/PlaceholderAPI)
