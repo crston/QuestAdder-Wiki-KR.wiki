@@ -1,5 +1,4 @@
-# Dialog
-Dialog refer to a conversation with NPC.  
+Dialog refers to a conversation with NPC.  
 ```
 test-npc:
   class: npc
@@ -26,7 +25,7 @@ test-dialog-1:
     - your health is %health(player())%! *****you can use function!
 ```
 ![녹화_2023_08_24_15_42_34_824](https://github.com/toxicity188/QuestAdder/assets/114675706/e3d3c5f8-8bd8-4ad2-994c-cb673c0c3385)  
-Talk refer to the sentence that the talker will talk.
+Talk refers to the sentence that the talker will talk.
 ## Talker
 ```
 test-dialog-1:
@@ -35,7 +34,7 @@ test-dialog-1:
     - "%name(player())%:: nice to see you."
 ```
 ![녹화_2023_08_24_15_45_29_275](https://github.com/toxicity188/QuestAdder/assets/114675706/163a1d78-b1ee-4e15-8345-354198720b8e)  
-Talker refer to the talker that will talk.
+Talker refers to the talker that will talk.
 ## Dialog
 ```
 test-dialog-1:
@@ -53,7 +52,7 @@ test-dialog-3:
     - you can randomize your dialog!
 ```
 ![녹화_2023_08_24_15_47_38_474](https://github.com/toxicity188/QuestAdder/assets/114675706/d31424df-6c65-4a79-bc59-a022bc977d00)  
-Dialog refer to the dialog that ready to start after **current dialog ends successfully.**
+Dialog refers to the dialog that ready to start after **current dialog ends successfully.**
 ## Interface
 ```
 test-dialog-1:
@@ -66,7 +65,7 @@ test-dialog-1:
     3: text
 ```
 ![녹화_2023_08_24_15_52_58_587](https://github.com/toxicity188/QuestAdder/assets/114675706/67f7e9a8-0459-4053-a92f-461dcd246452)  
-Interface refer to the interface that text will shown.  
+Interface refers to the interface that text will shown.  
 There are 3 interface here.
 - default
 - title
@@ -86,7 +85,7 @@ test-dialog-1:
       - message{m="nice to see you!"}
 ```
 ![녹화_2023_08_24_15_54_46_797](https://github.com/toxicity188/QuestAdder/assets/114675706/ce508ded-b49c-4309-ad0d-7996b8fd2782)  
-Action refer to the action script in QuestAdder.
+Action refers to the action script in QuestAdder.
 ## Gesture
 ```
 test-dialog-1:
@@ -99,7 +98,7 @@ test-dialog-1:
     1: title
 ```
 ![녹화_2023_08_24_15_57_18_75](https://github.com/toxicity188/QuestAdder/assets/114675706/55da5279-c0b7-4f18-8ac4-3f38d2131487)  
-Gesture refer to the gesture that NPC will play.
+Gesture refers to the gesture that NPC will play.
 ## Variable
 ```
 test-dialog-1:
@@ -116,7 +115,7 @@ test-dialog-2:
     - 0 @delete:luck
 ```
 ![녹화_2023_08_24_16_03_03_926](https://github.com/toxicity188/QuestAdder/assets/114675706/df86b0c5-9f03-4560-a172-e9aa39eade36)  
-Variable refer to the player's variable.   
+Variable refers to the player's variable.   
 
 QuestAdder supports three type of primitive variable.
 - Number(0,1,2...)
@@ -134,7 +133,7 @@ test-dialog-2:
     - test failure!
 ```
 ![녹화_2023_08_24_16_06_47_170](https://github.com/toxicity188/QuestAdder/assets/114675706/c03450bf-dfb6-4e7e-b244-fc56702c24ab)  
-Condition refer to the condition of the dialog. if any condition is not matched, dialog will no start.
+Condition refers to the condition of the dialog. if any condition is not matched, dialog will no start.
 ## Sub-Dialog
 ```
 test-dialog-1:
@@ -148,7 +147,7 @@ test-dialog-2:
   talk:
     - test failure!
 ```
-Sub-Dialog refer to the dialog that start when current dialog is fail to start by any reason.
+Sub-Dialog refers to the dialog that start when current dialog is fail to start by any reason.
 ## QnA
 ```
 test-dialog-1:
@@ -181,7 +180,7 @@ test-dialog-3:
     - oh, do you like cat?
 ```
 ![녹화_2023_08_24_16_11_13_0](https://github.com/toxicity188/QuestAdder/assets/114675706/9922b96f-421a-4077-937a-c0e9475e683f)  
-QnA refer to the QnA that start when current dialog is end.
+QnA refers to the QnA that start when current dialog is end.
 ## Sound
 ```
 test-dialog-1:
@@ -190,7 +189,7 @@ test-dialog-1:
   Sound:
     1: entity.ender_dragon.flap
 ```
-Sound refer to the sound that start with talk.
+Sound refers to the sound that start with talk.
 ## Index
 ```
 test-npc:
@@ -213,7 +212,7 @@ test-dialog-2:
     - 0 @set:test-npc
 ```
 ![녹화_2023_08_24_16_13_24_275](https://github.com/toxicity188/QuestAdder/assets/114675706/63ea1685-e340-461d-8c11-f757b94fa2e6)  
-Index refer to the index of NPC's dialog.  
+Index refers to the index of NPC's dialog.  
 If index is 1, second dialog of that NPC will start.
 ## Quest
 Quest manipulate the quest state of player.   
@@ -223,7 +222,7 @@ there are 3 operation here.
 - complete
 - remove
 ## Check
-Check refer to check the player's quest state.
+Check refers to check the player's quest state.
 
 there are 4 operation here.
 - has (whether player has this quest)
