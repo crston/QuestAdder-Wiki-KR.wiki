@@ -1,4 +1,3 @@
-# Configuration
 ![1](https://github.com/toxicity188/QuestAdder/assets/114675706/e863d05b-9d64-4caa-8105-015ee63a3d85)  
 If you successfully install it, this files will be created.  
 There are so many files here! but don't worry! I will help you and there is no need to understand all of this file.   
