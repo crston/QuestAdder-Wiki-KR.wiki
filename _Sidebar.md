@@ -1,6 +1,7 @@
 # [Setting](https://github.com/toxicity188/QuestAdder/wiki/Setting)
 - [Step 1. Install plugin](https://github.com/toxicity188/QuestAdder/wiki/Install-Plugin)
 - [Step 2. Configuration](https://github.com/toxicity188/QuestAdder/wiki/Configuration)  
+- [Step 3. Run example dialog](https://github.com/toxicity188/QuestAdder/wiki/Run-example-dialog)
 # [General](https://github.com/toxicity188/QuestAdder/wiki/General)
 - [Component](https://github.com/toxicity188/QuestAdder/wiki/Component)
 # [Mechanic](https://github.com/toxicity188/QuestAdder/wiki/Mechanic)
