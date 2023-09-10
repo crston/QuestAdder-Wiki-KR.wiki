@@ -1,0 +1,1 @@
+This page will teach you how to use API of QuestAdder.
