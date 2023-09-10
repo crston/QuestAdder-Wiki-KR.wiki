@@ -9,3 +9,4 @@
 # [Support](https://github.com/toxicity188/QuestAdder/wiki/Support)
 - [PlaceholderAPI](https://github.com/toxicity188/QuestAdder/wiki/PlaceholderAPI)
 # [API](https://github.com/toxicity188/QuestAdder/wiki/API)
+- [Step 1. Add dependency in Gradle](https://github.com/toxicity188/QuestAdder/wiki/Step-1.-Add-dependency-in-Gradle)
