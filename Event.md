@@ -26,4 +26,12 @@ This document is a list of available event.
 - [MMO break soulbound](https://github.com/toxicity188/QuestAdder/wiki/MMO-break-soulbound)
 - [MMO consume](https://github.com/toxicity188/QuestAdder/wiki/MMO-consume)
 - [MMO reforge](https://github.com/toxicity188/QuestAdder/wiki/MMO-reforge)
-
+> MythicLib
+- [MMO block](https://github.com/toxicity188/QuestAdder/wiki/MMO-block)
+- [MMO dodge](https://github.com/toxicity188/QuestAdder/wiki/MMO-dodge)
+- [MMO parry](https://github.com/toxicity188/QuestAdder/wiki/MMO-parry)
+- [MMO cast skill](https://github.com/toxicity188/QuestAdder/wiki/MMO-cast-skill)
+> MythicMobs
+- [Mythic damage](https://github.com/toxicity188/QuestAdder/wiki/Mythic-damage)
+- [Mythic heal](https://github.com/toxicity188/QuestAdder/wiki/Mythic-heal)
+- [Mythic kill](https://github.com/toxicity188/QuestAdder/wiki/Mythic-kill)
