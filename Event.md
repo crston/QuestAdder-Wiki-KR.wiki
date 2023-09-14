@@ -8,5 +8,8 @@ This document is a list of available event.
 - [Spell cast](https://github.com/toxicity188/QuestAdder/wiki/Spell-cast)
 - [Spell damage](https://github.com/toxicity188/QuestAdder/wiki/Spell-damage)
 - [Spell forget](https://github.com/toxicity188/QuestAdder/wiki/Spell-forget)
-- [Spell Learn](https://github.com/toxicity188/QuestAdder/wiki/Spell-Learn)
+- [Spell learn](https://github.com/toxicity188/QuestAdder/wiki/Spell-learn)
 - [Spell target](https://github.com/toxicity188/QuestAdder/wiki/Spell-target)
+> MMOCore
+- [MMO attribute use](https://github.com/toxicity188/QuestAdder/wiki/MMO-attribute-use)
+- [MMO class change] (https://github.com/toxicity188/QuestAdder/wiki/MMO-change-class)
