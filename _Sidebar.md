@@ -7,6 +7,7 @@
 # [Mechanic](https://github.com/toxicity188/QuestAdder/wiki/Mechanic)
 - [Dialog](https://github.com/toxicity188/QuestAdder/wiki/Dialog)
 # [Action script](https://github.com/toxicity188/QuestAdder/wiki/Action-script)
+- [Event](https://github.com/toxicity188/QuestAdder/wiki/Event)
 # [Support](https://github.com/toxicity188/QuestAdder/wiki/Support)
 - [PlaceholderAPI](https://github.com/toxicity188/QuestAdder/wiki/PlaceholderAPI)
 # [API](https://github.com/toxicity188/QuestAdder/wiki/API)
