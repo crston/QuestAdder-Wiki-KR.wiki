@@ -1,0 +1,1 @@
+This document will teach you how to use Action script.
