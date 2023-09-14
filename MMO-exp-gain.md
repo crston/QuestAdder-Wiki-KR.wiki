@@ -1,4 +1,4 @@
-Be called when player gain exp for some reason.
+Be called when player gains exp for some reason.
 # argument
 |argument|aliases|type|description|
 |---|---|---|---|
