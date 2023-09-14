@@ -1,4 +1,4 @@
-Call when custom block is clicked by player.
+Be called when custom block is clicked by player.
 
 # argument
 |argument|aliases|type|description|
