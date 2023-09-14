@@ -12,4 +12,4 @@ This document is a list of available event.
 - [Spell target](https://github.com/toxicity188/QuestAdder/wiki/Spell-target)
 > MMOCore
 - [MMO attribute use](https://github.com/toxicity188/QuestAdder/wiki/MMO-attribute-use)
-- [MMO class change] (https://github.com/toxicity188/QuestAdder/wiki/MMO-change-class)
+- [MMO class change](https://github.com/toxicity188/QuestAdder/wiki/MMO-change-class)
