@@ -19,3 +19,11 @@ This document is a list of available event.
 - [MMO item lock](https://github.com/toxicity188/QuestAdder/wiki/MMO-item-lock)
 - [MMO item unlock](https://github.com/toxicity188/QuestAdder/wiki/MMO-item-unlock)
 - [MMO party chat](https://github.com/toxicity188/QuestAdder/wiki/MMO-party-chat)
+> MMOItems
+- [MMO apply gemstone](https://github.com/toxicity188/QuestAdder/wiki/MMO-apply-gemstone)
+- [MMO unsocket gemstone](https://github.com/toxicity188/QuestAdder/wiki/MMO-unsocket-gemstone)
+- [MMO apply soulbound](https://github.com/toxicity188/QuestAdder/wiki/MMO-apply-soulbound)
+- [MMO break soulbound](https://github.com/toxicity188/QuestAdder/wiki/MMO-break-soulbound)
+- [MMO consume](https://github.com/toxicity188/QuestAdder/wiki/MMO-consume)
+- [MMO reforge](https://github.com/toxicity188/QuestAdder/wiki/MMO-reforge)
+
