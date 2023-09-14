@@ -1,4 +1,4 @@
-Call when custom block is broken by player.
+Be called when custom block is broken by player.
 
 # argument
 |argument|aliases|type|description|
