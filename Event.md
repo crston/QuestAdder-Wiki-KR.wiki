@@ -35,3 +35,14 @@ This document is a list of available event.
 - [Mythic damage](https://github.com/toxicity188/QuestAdder/wiki/Mythic-damage)
 - [Mythic heal](https://github.com/toxicity188/QuestAdder/wiki/Mythic-heal)
 - [Mythic kill](https://github.com/toxicity188/QuestAdder/wiki/Mythic-kill)
+> Oraxen
+- [Oraxen furniture break](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-furniture-break)
+- [Oraxen furniture click](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-furniture-click)
+- [Oraxen furniture place](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-furniture-place)
+- [Oraxen note break](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-note-break)
+- [Oraxen note click](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-note-click)
+- [Oraxen note place](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-note-place)
+- [Oraxen string break](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-break)
+- [Oraxen string click](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-click)
+- [Oraxen string place](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-place)
+
