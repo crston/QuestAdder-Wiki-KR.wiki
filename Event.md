@@ -13,3 +13,9 @@ This document is a list of available event.
 > MMOCore
 - [MMO attribute use](https://github.com/toxicity188/QuestAdder/wiki/MMO-attribute-use)
 - [MMO class change](https://github.com/toxicity188/QuestAdder/wiki/MMO-change-class)
+- [MMO combat](https://github.com/toxicity188/QuestAdder/wiki/MMO-combat)
+- [MMO exp gain](https://github.com/toxicity188/QuestAdder/wiki/MMO-exp-gain)
+- [MMO guild chat](https://github.com/toxicity188/QuestAdder/wiki/MMO-guild-chat)
+- [MMO item lock](https://github.com/toxicity188/QuestAdder/wiki/MMO-item-lock)
+- [MMO item unlock](https://github.com/toxicity188/QuestAdder/wiki/MMO-item-unlock)
+- [MMO party chat](https://github.com/toxicity188/QuestAdder/wiki/MMO-party-chat)
