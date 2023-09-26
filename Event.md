@@ -1,5 +1,11 @@
 This document is a list of available event.
 
+# Global argument
+|argument|aliases|type|description|
+|---|---|---|---|
+|chance||double|the chance of event|
+
+# List
 > ItemsAdder
 - [Custom block break](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-break)
 - [Custom block click](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-click)
