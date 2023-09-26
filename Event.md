@@ -5,7 +5,21 @@ This document is a description of action script's event.
 |---|---|---|---|
 |chance||double|the chance of event|
 
-# Event list
+# Default
+- [Animation](https://github.com/toxicity188/QuestAdder/wiki/Animation)
+- [Attack](https://github.com/toxicity188/QuestAdder/wiki/Attack)
+- [Block break](https://github.com/toxicity188/QuestAdder/wiki/Block-break)
+- [Block click](https://github.com/toxicity188/QuestAdder/wiki/Block-click)
+- [Block place](https://github.com/toxicity188/QuestAdder/wiki/Block-place)
+- [World change](https://github.com/toxicity188/QuestAdder/wiki/Change-world)
+- [Chat](https://github.com/toxicity188/QuestAdder/wiki/Chat)
+- [Command](https://github.com/toxicity188/QuestAdder/wiki/Command)
+- [Entity click](https://github.com/toxicity188/QuestAdder/wiki/Entity-click)
+- [Fish](https://github.com/toxicity188/QuestAdder/wiki/Fish)
+- [Give reward](https://github.com/toxicity188/QuestAdder/wiki/Give-reward)
+- [Item click](https://github.com/toxicity188/QuestAdder/wiki/Item-click)
+
+# Support
 > ItemsAdder
 - [Custom block break](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-break)
 - [Custom block click](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-click)
