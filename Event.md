@@ -1,11 +1,11 @@
-This document is a list of available event.
+This document is a description of action script's event.
 
 # Global argument
 |argument|aliases|type|description|
 |---|---|---|---|
 |chance||double|the chance of event|
 
-# List
+# Event list
 > ItemsAdder
 - [Custom block break](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-break)
 - [Custom block click](https://github.com/toxicity188/QuestAdder/wiki/Custom-block-click)
