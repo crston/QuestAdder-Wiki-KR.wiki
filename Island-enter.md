@@ -1,4 +1,4 @@
-Be called when entered in inland.
+Be called when entered in island.
 # argument
 |argument|aliases|type|description|
 |---|---|---|---|
