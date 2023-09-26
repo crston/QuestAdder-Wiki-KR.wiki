@@ -46,3 +46,15 @@ This document is a list of available event.
 - [Oraxen string click](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-click)
 - [Oraxen string place](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-place)
 > SuperiorSkyBlock
+- [Island chat](https://github.com/toxicity188/QuestAdder/wiki/Island-chat)
+- [Island close](https://github.com/toxicity188/QuestAdder/wiki/Island-close)
+- [Island create](https://github.com/toxicity188/QuestAdder/wiki/Island-create)
+- [Island enter](https://github.com/toxicity188/QuestAdder/wiki/Island-enter)
+- [Island invite](https://github.com/toxicity188/QuestAdder/wiki/Island-invite)
+- [Island join](https://github.com/toxicity188/QuestAdder/wiki/Island-join)
+- [Island open](https://github.com/toxicity188/QuestAdder/wiki/Island-open)
+- [Island quit](https://github.com/toxicity188/QuestAdder/wiki/Island-quit)
+- [Island rate](https://github.com/toxicity188/QuestAdder/wiki/Island-rate)
+> WorldGuard
+- [Region enter](https://github.com/toxicity188/QuestAdder/wiki/Region-enter)
+- [Region exit](https://github.com/toxicity188/QuestAdder/wiki/Region-exit)
