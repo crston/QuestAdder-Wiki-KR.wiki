@@ -1,4 +1,4 @@
-Be called when player animate some animation.
+Be called when player animates some animation.
 # argument
 |argument|aliases|type|description|
 |---|---|---|---|
