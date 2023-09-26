@@ -45,4 +45,4 @@ This document is a list of available event.
 - [Oraxen string break](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-break)
 - [Oraxen string click](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-click)
 - [Oraxen string place](https://github.com/toxicity188/QuestAdder/wiki/Oraxen-string-place)
-
+> SuperiorSkyBlock
