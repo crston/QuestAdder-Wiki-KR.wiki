@@ -1,6 +1,6 @@
 # [초기 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 - [플러그인 설치](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EC%B9%98)
-- [콘피그 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Configuration)  
+- [콘피그 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Config-설정)  
 - [기본 샘플 대화](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B8%B0%EB%B3%B8-%EC%83%98%ED%94%8C-%EB%8C%80%ED%99%94)
 # [공통 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B3%B5%ED%86%B5-%EC%84%A4%EC%A0%95)
 - [텍스트 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%84%A4%EC%A0%95)
