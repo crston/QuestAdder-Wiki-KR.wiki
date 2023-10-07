@@ -8,7 +8,7 @@
 - [Dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Dialog)
 # [Action script](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Action-script)
 - [Event](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Event)
-# [Support](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Support)
+# [지원](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%A7%80%EC%9B%90)
 - [PlaceholderAPI](https://github.com/crston/QuestAdder-Wiki-KR/wiki/PlaceholderAPI)
 # [API](https://github.com/crston/QuestAdder-Wiki-KR/wiki/API)
 - [Step 1. Add dependency in Gradle](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-1.-Add-dependency-in-Gradle)
