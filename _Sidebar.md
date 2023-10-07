@@ -1,4 +1,4 @@
-# [초기 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/초기-설정)
+# [초기 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 - [플러그인 설치](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EC%B9%98)
 - [Step 2. Configuration](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Configuration)  
 - [Step 3. Run example dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Run-example-dialog)
