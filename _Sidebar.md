@@ -3,7 +3,7 @@
 - [Step 2. Configuration](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Configuration)  
 - [Step 3. Run example dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Run-example-dialog)
 # [General](https://github.com/crston/QuestAdder-Wiki-KR/wiki/General)
-- [Component](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Component)
+- [텍스트 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%84%A4%EC%A0%95)
 # [Mechanic](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Mechanic)
 - [Dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Dialog)
 # [Action script](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Action-script)
