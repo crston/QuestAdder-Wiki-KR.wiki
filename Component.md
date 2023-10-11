@@ -34,12 +34,12 @@ test-dialog-1:
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
 you can use gradient color by using **<<gradient:color-color>>** pattern.
 ## Space
+![2023-08-25_18 43 34](https://github.com/toxicity188/QuestAdder/assets/114675706/dc0d1da3-d303-44a7-956e-d935f472d8bf)  
 ```
 test-dialog-1:
   talk:
     - Hello <space:100>world!
 ```
-![2023-08-25_18 43 34](https://github.com/toxicity188/QuestAdder/assets/114675706/dc0d1da3-d303-44a7-956e-d935f472d8bf)  
 you can use space font by using **<<space:pixel>>** pattern.
 ## Font
 you can use your custom font by using **<font:font key>** pattern.
