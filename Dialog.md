@@ -13,6 +13,7 @@ test-dialog-1:
   talk:
     - hello world!
 ```
+기본적인 대화 예제입니다
 
 ## Talk
 ![녹화_2023_08_24_15_42_34_824](https://github.com/toxicity188/QuestAdder/assets/114675706/e3d3c5f8-8bd8-4ad2-994c-cb673c0c3385)  
