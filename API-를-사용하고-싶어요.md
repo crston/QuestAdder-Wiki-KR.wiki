@@ -1,9 +1,13 @@
-First, you have to get APIManager.
+먼저 APIManager 를 구해옵시다
+
 ``` java
 QuestAdderAPI.getInstance().getAPIManager()
 ```
-Second, just use it!  
-There is my code example.
+
+그냥 따라하세요
+
+제 코드 예제를 보여드리겠습니다
+
 ``` kotlin
         QuestAdderAPI.getInstance().apiManager.addItemDatabase(object : ItemDatabase {
             override fun getKeys(): Collection<String> {
