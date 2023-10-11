@@ -55,6 +55,7 @@ test-dialog-3:
 ```
 Dialog refers to the dialog that ready to start after **current dialog ends successfully.**
 ## Interface
+![녹화_2023_08_24_15_52_58_587](https://github.com/toxicity188/QuestAdder/assets/114675706/67f7e9a8-0459-4053-a92f-461dcd246452)  
 ```
 test-dialog-1:
   talk:
@@ -65,13 +66,13 @@ test-dialog-1:
     2: title
     3: text
 ```
-![녹화_2023_08_24_15_52_58_587](https://github.com/toxicity188/QuestAdder/assets/114675706/67f7e9a8-0459-4053-a92f-461dcd246452)  
 Interface refers to the interface that text will shown.  
 There are 3 interface here.
 - default
 - title
 - text
 ## Action
+![녹화_2023_08_24_15_54_46_797](https://github.com/toxicity188/QuestAdder/assets/114675706/ce508ded-b49c-4309-ad0d-7996b8fd2782) 
 ```
 test-dialog-1:
   talk:
@@ -84,10 +85,10 @@ test-dialog-1:
       - message{m="hello!"}
       - delay 20
       - message{m="nice to see you!"}
-```
-![녹화_2023_08_24_15_54_46_797](https://github.com/toxicity188/QuestAdder/assets/114675706/ce508ded-b49c-4309-ad0d-7996b8fd2782)  
+``` 
 Action refers to the action script in QuestAdder.
 ## Gesture
+![녹화_2023_08_24_15_57_18_75](https://github.com/toxicity188/QuestAdder/assets/114675706/55da5279-c0b7-4f18-8ac4-3f38d2131487)  
 ```
 test-dialog-1:
   talk:
@@ -98,9 +99,9 @@ test-dialog-1:
   interface:
     1: title
 ```
-![녹화_2023_08_24_15_57_18_75](https://github.com/toxicity188/QuestAdder/assets/114675706/55da5279-c0b7-4f18-8ac4-3f38d2131487)  
 Gesture refers to the gesture that NPC will play.
 ## Variable
+![녹화_2023_08_24_16_03_03_926](https://github.com/toxicity188/QuestAdder/assets/114675706/df86b0c5-9f03-4560-a172-e9aa39eade36)  
 ```
 test-dialog-1:
   talk:
@@ -115,7 +116,6 @@ test-dialog-2:
   variable:
     - 0 @delete:luck
 ```
-![녹화_2023_08_24_16_03_03_926](https://github.com/toxicity188/QuestAdder/assets/114675706/df86b0c5-9f03-4560-a172-e9aa39eade36)  
 Variable refers to the player's variable.   
 
 QuestAdder supports three type of primitive variable.
