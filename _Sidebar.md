@@ -6,7 +6,7 @@
 - [텍스트 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%84%A4%EC%A0%95)
 # [기술](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B8%B0%EC%88%A0)
 - [Dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Dialog)
-# [작업 스크립트](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Action-script)
+# [작업](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Action-script)
 - [Event](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Event)
 # [지원](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%A7%80%EC%9B%90)
 - [PlaceholderAPI](https://github.com/crston/QuestAdder-Wiki-KR/wiki/PlaceholderAPI)
