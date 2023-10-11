@@ -1,4 +1,4 @@
-Dialog refers to a conversation with NPC.  
+대화는 NPC 와의 대화를 의미합니다 
 ```
 test-npc:
   class: npc
