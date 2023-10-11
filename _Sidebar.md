@@ -3,7 +3,7 @@
 - [콘피그 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%BD%98%ED%94%BC%EA%B7%B8-%EC%84%A4%EC%A0%95)  
 - [기본 샘플 대화](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B8%B0%EB%B3%B8-%EC%83%98%ED%94%8C-%EB%8C%80%ED%99%94)
 # [공통 설정](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B3%B5%ED%86%B5-%EC%84%A4%EC%A0%95)
-- [Component](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%84%A4%EC%A0%95)
+- [Component](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Component)
 # [기술](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EA%B8%B0%EC%88%A0)
 - [Dialog](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Dialog)
 # [작업](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Action-script)
