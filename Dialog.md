@@ -27,8 +27,8 @@ test-dialog-1:
     - your health is %health(player())%! *****you can use function!
 ```
 Talk refers to the sentence that the talker will talk.
-![녹화_2023_08_24_15_45_29_275](https://github.com/toxicity188/QuestAdder/assets/114675706/163a1d78-b1ee-4e15-8345-354198720b8e)  
 ## Talker
+![녹화_2023_08_24_15_45_29_275](https://github.com/toxicity188/QuestAdder/assets/114675706/163a1d78-b1ee-4e15-8345-354198720b8e)  
 ```
 test-dialog-1:
   talk:
@@ -37,6 +37,7 @@ test-dialog-1:
 ```
 Talker refers to the talker that will talk.
 ## Dialog
+![녹화_2023_08_24_15_47_38_474](https://github.com/toxicity188/QuestAdder/assets/114675706/d31424df-6c65-4a79-bc59-a022bc977d00)  
 ```
 test-dialog-1:
   talk:
@@ -52,7 +53,6 @@ test-dialog-3:
   talk:
     - you can randomize your dialog!
 ```
-![녹화_2023_08_24_15_47_38_474](https://github.com/toxicity188/QuestAdder/assets/114675706/d31424df-6c65-4a79-bc59-a022bc977d00)  
 Dialog refers to the dialog that ready to start after **current dialog ends successfully.**
 ## Interface
 ```
