@@ -6,7 +6,7 @@ QuestAdderAPI.getInstance().getAPIManager()
 
 그냥 따라하세요
 
-제 코드 샘플을 보여드리겠습니다
+제 코드를 보여드리겠습니다
 
 ``` kotlin
         QuestAdderAPI.getInstance().apiManager.addItemDatabase(object : ItemDatabase {
