@@ -32,6 +32,11 @@ test-dialog-1:
 
 ## 그라데이션
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
+test-dialog-1:
+  talk:
+    - <gradient:red>Hello world!
+
+```
 텍스트에 그라데이션 효과를 주고 싶다면 이렇게!! **<<gradient:color-color>>**
 ## 공백 효과
 ![2023-08-25_18 43 34](https://github.com/toxicity188/QuestAdder/assets/114675706/dc0d1da3-d303-44a7-956e-d935f472d8bf)  
