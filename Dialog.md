@@ -89,6 +89,7 @@ test-dialog-1:
       - message{m="nice to see you!"}
 ``` 
 작업은 QuestAdder 의 작업 스크립트를 말합니다
+
 개발자 편의성을 위해 Mythicmobs 과 유사하게 만들어졌습니다
 ## Gesture
 ![녹화_2023_08_24_15_57_18_75](https://github.com/toxicity188/QuestAdder/assets/114675706/55da5279-c0b7-4f18-8ac4-3f38d2131487)  
@@ -102,7 +103,7 @@ test-dialog-1:
   interface:
     1: title
 ```
-Gesture refers to the gesture that NPC will play.
+NPC 가 보여줄 제스쳐를 지정합니다
 ## Variable
 ![녹화_2023_08_24_16_03_03_926](https://github.com/toxicity188/QuestAdder/assets/114675706/df86b0c5-9f03-4560-a172-e9aa39eade36)  
 ```
