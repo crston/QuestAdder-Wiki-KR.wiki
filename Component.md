@@ -46,7 +46,7 @@ test-dialog-1:
   talk:
     - Hello <space:100>world!
 ```
-you can use space font by using **<<space:pixel>>** pattern.
+텍스트에 공백 효과를 주고 싶다면 이렇게!! **<<space:pixel>>**
 ## 폰트 지정
 you can use your custom font by using **<font:font key>** pattern.
 ## 아이콘 지정
