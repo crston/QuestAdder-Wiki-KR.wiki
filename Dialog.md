@@ -1,5 +1,6 @@
 대화는 NPC 와의 대화를 의미합니다 
 ## Dialog
+![2023-08-24_15 38 25](https://github.com/toxicity188/QuestAdder/assets/114675706/c206f2ae-5892-477b-882f-3e81d893ac01)  
 ```
 test-npc:
   class: npc
@@ -12,9 +13,9 @@ test-dialog-1:
   talk:
     - hello world!
 ```
-![2023-08-24_15 38 25](https://github.com/toxicity188/QuestAdder/assets/114675706/c206f2ae-5892-477b-882f-3e81d893ac01)  
 
 ## Talk
+![녹화_2023_08_24_15_42_34_824](https://github.com/toxicity188/QuestAdder/assets/114675706/e3d3c5f8-8bd8-4ad2-994c-cb673c0c3385)  
 ```
 test-dialog-1:
   talk:
@@ -25,8 +26,8 @@ test-dialog-1:
     - <color:purple><decoration:bold,italic>Like this!
     - your health is %health(player())%! *****you can use function!
 ```
-![녹화_2023_08_24_15_42_34_824](https://github.com/toxicity188/QuestAdder/assets/114675706/e3d3c5f8-8bd8-4ad2-994c-cb673c0c3385)  
 Talk refers to the sentence that the talker will talk.
+![녹화_2023_08_24_15_45_29_275](https://github.com/toxicity188/QuestAdder/assets/114675706/163a1d78-b1ee-4e15-8345-354198720b8e)  
 ## Talker
 ```
 test-dialog-1:
@@ -34,7 +35,6 @@ test-dialog-1:
     - hello %name(player())%!
     - "%name(player())%:: nice to see you."
 ```
-![녹화_2023_08_24_15_45_29_275](https://github.com/toxicity188/QuestAdder/assets/114675706/163a1d78-b1ee-4e15-8345-354198720b8e)  
 Talker refers to the talker that will talk.
 ## Dialog
 ```
