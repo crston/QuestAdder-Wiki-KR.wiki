@@ -120,12 +120,14 @@ test-dialog-2:
   variable:
     - 0 @delete:luck
 ```
-Variable refers to the player's variable.   
+변수는 플레이어의 변수를 의미합니다 
 
-QuestAdder supports three type of primitive variable.
+QuestAdder는 세 가지 유형의 기본 변수를 지원합니다
+
 - Number(0,1,2...)
 - Boolean(true, false)
 - String('string')
+
 ## Condition
 ![녹화_2023_08_24_16_06_47_170](https://github.com/toxicity188/QuestAdder/assets/114675706/c03450bf-dfb6-4e7e-b244-fc56702c24ab)  
 ```
