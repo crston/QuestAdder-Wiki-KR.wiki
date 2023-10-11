@@ -140,7 +140,10 @@ test-dialog-2:
   talk:
     - test failure!
 ```
-Condition refers to the condition of the dialog. if any condition is not matched, dialog will no start.
+조건은 대화의 조건을 나타냅니다
+
+일치하지 않는 조건이 있으면 대화가 성립되지 않습니다
+
 ## Sub-Dialog
 ```
 test-dialog-1:
@@ -154,7 +157,9 @@ test-dialog-2:
   talk:
     - test failure!
 ```
-Sub-Dialog refers to the dialog that start when current dialog is fail to start by any reason.
+
+보조 대화는 현재 대화가 어떤 이유로 시작되지 않을 때 보여줄 대화입니다
+
 ## QnA
 ![녹화_2023_08_24_16_11_13_0](https://github.com/toxicity188/QuestAdder/assets/114675706/9922b96f-421a-4077-937a-c0e9475e683f)  
 ```
@@ -187,7 +192,9 @@ test-dialog-3:
   talk:
     - oh, do you like cat?
 ```
-QnA refers to the QnA that start when current dialog is end.
+
+QnA는 현재 대화가 종료되면 시작되는 QnA 를 나타냅니다
+
 ## Sound
 ```
 test-dialog-1:
@@ -196,7 +203,9 @@ test-dialog-1:
   Sound:
     1: entity.ender_dragon.flap
 ```
-Sound refers to the sound that start with talk.
+
+소리는 대화가 시작될 때 재생할 소리입니다
+
 ## Index
 ![녹화_2023_08_24_16_13_24_275](https://github.com/toxicity188/QuestAdder/assets/114675706/63ea1685-e340-461d-8c11-f757b94fa2e6)  
 ```
