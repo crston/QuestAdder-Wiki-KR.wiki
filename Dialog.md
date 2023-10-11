@@ -228,12 +228,14 @@ test-dialog-2:
   index:
     - 0 @set:test-npc
 ```
-Index refers to the index of NPC's dialog.  
-If index is 1, second dialog of that NPC will start.
-## Quest
-Quest manipulate the quest state of player.   
+인덱스는 NPC 대화의 인덱스를 의미합니다
 
-there are 3 operation here.
+index가 1이면 해당 NPC 의 다음 대화가 시작됩니다
+
+## Quest
+퀘스트는 플레이어의 퀘스트 상태를 조작합니다
+
+다음과 같은 작업이 있습니다
 - give
 - complete
 - remove
