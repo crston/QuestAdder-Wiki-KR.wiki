@@ -28,7 +28,7 @@ test-dialog-1:
 ```
 텍스트 효과를 변경하고 싶다면 이렇게!! **<<decoration:dec1,dec2>>**
 
-사용 가능한 글꼴 효과는 bold, italic, underline 이(가) 있습니다
+사용 가능한 텍스트 효과는 bold, italic, underline 이(가) 있습니다
 
 ## Gradient
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
