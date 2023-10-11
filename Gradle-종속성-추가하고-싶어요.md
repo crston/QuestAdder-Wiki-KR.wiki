@@ -1,4 +1,5 @@
-First, you have to add jitpack.io in your repo.
+먼저 저장소에 jitpack.io 를 추가해야 합니다
+
 ``` groovy
 repositories {
     mavenCentral()
@@ -13,6 +14,9 @@ dependencies {
     compileOnly "com.github.toxicity188:QuestAdder:master-SNAPSHOT"
 }
 ```
-And reload your Gradle.  
+
+Gradle 를 다시 시작합니다
+
 ![111](https://github.com/toxicity188/QuestAdder/assets/114675706/2cefb3c3-a3e7-4f15-b5d4-95b29c6007a7)  
-Done!
+
+끝!
