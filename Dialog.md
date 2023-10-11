@@ -88,7 +88,7 @@ test-dialog-1:
       - delay 20
       - message{m="nice to see you!"}
 ``` 
-작업은 QuestAdder 의 작업 스크립트를 말합니다
+액션은 QuestAdder 의 액션 스크립트를 말합니다
 
 개발자 편의성을 위해 Mythicmobs 과 유사하게 만들어졌습니다
 ## Gesture
