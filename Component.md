@@ -35,7 +35,7 @@ test-dialog-1:
 ```
 test-dialog-1:
   talk:
-    - <gradient:red>Hello world!
+    - <gradient:yellow-red>Hello world!
 
 ```
 텍스트에 그라데이션 효과를 주고 싶다면 이렇게!! **<<gradient:color-color>>**
