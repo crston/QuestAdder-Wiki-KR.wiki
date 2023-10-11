@@ -67,8 +67,9 @@ test-dialog-1:
     2: title
     3: text
 ```
-Interface refers to the interface that text will shown.  
-There are 3 interface here.
+인터페이스는 텍스트가 표시되는 인터페이스를 말합니다
+
+인터페이스로 사용할 수 있는 목록입니다
 - default
 - title
 - text
