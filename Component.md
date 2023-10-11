@@ -48,8 +48,8 @@ you can use your custom font by using **<font:font key>** pattern.
 First, to use icon, you have to bring your icon.  
 ![14](https://github.com/toxicity188/QuestAdder/assets/114675706/46bbaae3-c04d-4a09-8136-e2bbf73ffe45)  
 Second, put your icon to QuestAdder/resources/fonts folder.
-```
 ![16](https://github.com/toxicity188/QuestAdder/assets/114675706/69dab51a-d872-40e6-a979-08bebd3a1e0a)  
+```
 test-dialog-1:
   talk:
     - Hello <image:scroll>world!
