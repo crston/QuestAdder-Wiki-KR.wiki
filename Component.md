@@ -32,6 +32,7 @@ test-dialog-1:
 
 ## 그라데이션
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
+```
 test-dialog-1:
   talk:
     - <gradient:red>Hello world!
