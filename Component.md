@@ -27,6 +27,7 @@ test-dialog-1:
 
 ```
 텍스트 효과를 변경하고 싶다면 이렇게!! **<<decoration:dec1,dec2>>**
+
 사용 가능한 글꼴 효과는 bold, italic, underline 이(가) 있습니다
 
 ## Gradient
