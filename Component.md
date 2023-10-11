@@ -65,4 +65,6 @@ test-dialog-1:
   talk:
     - Hello <image:scroll>world!
 ```
-이제 텍스트에 아이콘을 사용하고 싶다면 이렇게!! **<image:name of file without extension>**
+아이콘 설정을 마쳤습니다
+
+넣은 아이콘을 텍스트에 사용하고 싶다면 이렇게!! **<image:name of file without extension>**
