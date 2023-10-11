@@ -11,7 +11,7 @@
 # [지원](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%A7%80%EC%9B%90)
 - [PlaceholderAPI](https://github.com/crston/QuestAdder-Wiki-KR/wiki/PlaceholderAPI)
 # [API](https://github.com/crston/QuestAdder-Wiki-KR/wiki/API)
-- [Step 1. Add dependency in Gradle](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Gradle-%E2%80%90-%EC%A2%85%EC%86%8D%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94)
+- [Gradle ‐ 종속성 추가하고 싶어요](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Gradle-%E2%80%90-%EC%A2%85%EC%86%8D%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94)
 - [Step 2. API usage](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-2.-API-usage)
 - [Step 3. Add custom action](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-3.-Add-custom-action)
 - [Step 4. Add custom event](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-4.-Add-custom-event)
