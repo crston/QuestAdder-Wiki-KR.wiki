@@ -1,4 +1,5 @@
 대화는 NPC 와의 대화를 의미합니다 
+## Dialog
 ```
 test-npc:
   class: npc
