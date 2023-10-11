@@ -123,6 +123,7 @@ QuestAdder supports three type of primitive variable.
 - Boolean(true, false)
 - String('string')
 ## Condition
+![녹화_2023_08_24_16_06_47_170](https://github.com/toxicity188/QuestAdder/assets/114675706/c03450bf-dfb6-4e7e-b244-fc56702c24ab)  
 ```
 test-dialog-1:
   talk:
@@ -133,7 +134,6 @@ test-dialog-2:
   talk:
     - test failure!
 ```
-![녹화_2023_08_24_16_06_47_170](https://github.com/toxicity188/QuestAdder/assets/114675706/c03450bf-dfb6-4e7e-b244-fc56702c24ab)  
 Condition refers to the condition of the dialog. if any condition is not matched, dialog will no start.
 ## Sub-Dialog
 ```
@@ -150,6 +150,7 @@ test-dialog-2:
 ```
 Sub-Dialog refers to the dialog that start when current dialog is fail to start by any reason.
 ## QnA
+![녹화_2023_08_24_16_11_13_0](https://github.com/toxicity188/QuestAdder/assets/114675706/9922b96f-421a-4077-937a-c0e9475e683f)  
 ```
 test-dialog-1:
   talk:
@@ -180,7 +181,6 @@ test-dialog-3:
   talk:
     - oh, do you like cat?
 ```
-![녹화_2023_08_24_16_11_13_0](https://github.com/toxicity188/QuestAdder/assets/114675706/9922b96f-421a-4077-937a-c0e9475e683f)  
 QnA refers to the QnA that start when current dialog is end.
 ## Sound
 ```
@@ -192,6 +192,7 @@ test-dialog-1:
 ```
 Sound refers to the sound that start with talk.
 ## Index
+![녹화_2023_08_24_16_13_24_275](https://github.com/toxicity188/QuestAdder/assets/114675706/63ea1685-e340-461d-8c11-f757b94fa2e6)  
 ```
 test-npc:
   class: npc
@@ -212,7 +213,6 @@ test-dialog-2:
   index:
     - 0 @set:test-npc
 ```
-![녹화_2023_08_24_16_13_24_275](https://github.com/toxicity188/QuestAdder/assets/114675706/63ea1685-e340-461d-8c11-f757b94fa2e6)  
 Index refers to the index of NPC's dialog.  
 If index is 1, second dialog of that NPC will start.
 ## Quest
