@@ -30,7 +30,7 @@ test-dialog-1:
 
 사용 가능한 텍스트 효과는 bold, italic, underline 이(가) 있습니다
 
-## Gradient
+## 그라데이션
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
 you can use gradient color by using **<<gradient:color-color>>** pattern.
 ## 공백 효과
@@ -41,9 +41,9 @@ test-dialog-1:
     - Hello <space:100>world!
 ```
 you can use space font by using **<<space:pixel>>** pattern.
-## 폰트
+## 폰트 지정
 you can use your custom font by using **<font:font key>** pattern.
-## 아이콘
+## 아이콘 지정
 ![13](https://github.com/toxicity188/QuestAdder/assets/114675706/8ff12e6e-69af-454b-b56f-35dd93d3045f)  
 First, to use icon, you have to bring your icon.  
 ![14](https://github.com/toxicity188/QuestAdder/assets/114675706/46bbaae3-c04d-4a09-8136-e2bbf73ffe45)  
