@@ -54,7 +54,7 @@ test-dialog-3:
   talk:
     - you can randomize your dialog!
 ```
-Dialog refers to the dialog that ready to start after **current dialog ends successfully.**
+Dialog 는 현재 대화가 성공적으로 종료된 후 나타낼 대화를 의미합니다
 ## Interface
 ![녹화_2023_08_24_15_52_58_587](https://github.com/toxicity188/QuestAdder/assets/114675706/67f7e9a8-0459-4053-a92f-461dcd246452)  
 ```
