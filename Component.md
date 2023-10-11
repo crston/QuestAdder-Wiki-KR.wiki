@@ -53,8 +53,10 @@ test-dialog-1:
 ![13](https://github.com/toxicity188/QuestAdder/assets/114675706/8ff12e6e-69af-454b-b56f-35dd93d3045f)  
 먼저 아이콘을 사용하기 위해서는 아이콘을 가져와야 합니다
 
+
 ![14](https://github.com/toxicity188/QuestAdder/assets/114675706/46bbaae3-c04d-4a09-8136-e2bbf73ffe45)  
 아이콘을 QuestAdder/resources/fonts 폴더에 넣으세요
+
 
 ![16](https://github.com/toxicity188/QuestAdder/assets/114675706/69dab51a-d872-40e6-a979-08bebd3a1e0a)  
 
