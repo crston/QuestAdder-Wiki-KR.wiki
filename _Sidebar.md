@@ -13,5 +13,5 @@
 # [API](https://github.com/crston/QuestAdder-Wiki-KR/wiki/API)
 - [Gradle 종속성 추가하고 싶어요](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Gradle-%EC%A2%85%EC%86%8D%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94)
 - [API 를 사용하고 싶어요](https://github.com/crston/QuestAdder-Wiki-KR/wiki/API-%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94)
-- [Step 3. Add custom action](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-3.-Add-custom-action)
+- [사용자 지정 작업을 추가하고 싶어요](https://github.com/crston/QuestAdder-Wiki-KR/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-%EC%9E%91%EC%97%85%EC%9D%84-%EC%B6%94%EA%B0%80%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%96%B4%EC%9A%94)
 - [Step 4. Add custom event](https://github.com/crston/QuestAdder-Wiki-KR/wiki/Step-4.-Add-custom-event)
