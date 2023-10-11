@@ -18,14 +18,16 @@ test-dialog-1:
     - <color:#FFD800>Hello world!
 ```
 텍스트에 HEX 색상을 지정하고 싶다면 이렇게!! **<color:#hex(six char)>**
-## Decoration
+## 텍스트 효과
 ```
 test-dialog-1:
   talk:
     - <decoration:bold,italic>Hello world!
 ```
 ![4](https://github.com/toxicity188/QuestAdder/assets/114675706/5a6638c1-a1b7-4017-8aaf-1c81f6e80e9d)  
-you can decorate your text like bold, italic, underline, and etc by using **<<decoration:dec1,dec2>>** pattern.
+텍스트 효과를 변경하고 싶다면 이렇게!! **<<decoration:dec1,dec2>>**
+사용 가능한 글꼴 효과는 bold, italic, underline 이(가) 있습니다
+
 ## Gradient
 ![3](https://github.com/toxicity188/QuestAdder/assets/114675706/70c3b56c-4ac6-447c-bec9-23adc226c2ae)  
 you can use gradient color by using **<<gradient:color-color>>** pattern.
