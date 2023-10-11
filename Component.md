@@ -48,16 +48,16 @@ test-dialog-1:
 ```
 텍스트에 공백 효과를 주고 싶다면 이렇게!! **<<space:pixel>>**
 ## 폰트 지정
-you can use your custom font by using **<font:font key>** pattern.
+사용자 정의 글꼴을 지정하고 싶다면 이렇게!! **<font:font key>**
 ## 아이콘 지정
 ![13](https://github.com/toxicity188/QuestAdder/assets/114675706/8ff12e6e-69af-454b-b56f-35dd93d3045f)  
-First, to use icon, you have to bring your icon.  
+먼저 아이콘을 사용하기 위해서는 아이콘을 가져와야 합니다 
 ![14](https://github.com/toxicity188/QuestAdder/assets/114675706/46bbaae3-c04d-4a09-8136-e2bbf73ffe45)  
-Second, put your icon to QuestAdder/resources/fonts folder.
+아이콘을 QuestAdder/resources/fonts 폴더에 넣으세
 ![16](https://github.com/toxicity188/QuestAdder/assets/114675706/69dab51a-d872-40e6-a979-08bebd3a1e0a)  
 ```
 test-dialog-1:
   talk:
     - Hello <image:scroll>world!
 ```
-Third, use **<image:name of file without extension>** pattern.
+이제 텍스트에 아이콘을 사용하고 싶다면 이렇게!! **<image:name of file without extension>**
