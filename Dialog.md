@@ -240,11 +240,12 @@ index가 1이면 해당 NPC 의 다음 대화가 시작됩니다
 - complete
 - remove
 ## Check
-Check refers to check the player's quest state.
+확인은 플레이어의 퀘스트 상태를 확인하는 것을 의미합니다
 
-there are 4 operation here.
-- has (whether player has this quest)
-- complete (whether player fulfill all of condition of this quest)
-- ready (whether player have an enough inventory to get reward)
-- clear (whether player cleared this quest)
-if you plus '!' to first char of it, this function will be reversed. For example, !complete is not complete.
+다음과 같은 작업이 있습니다
+- has (플레이어가 이 퀘스트를 가지고 있습니까?)
+- complete (플레이어가 이 퀘스트의 조건을 모두 충족합니까?)
+- ready (플레이어가 보상을 받을 충분한 인벤토리 공간을 가지고 있습니까?)
+- clear (플레이어가 이 퀘스트를 클리어 했습니까?)
+'!' 를 앞에 붙인 경우 != 을 쓴 것과 같습니다
+예제 - !complete
